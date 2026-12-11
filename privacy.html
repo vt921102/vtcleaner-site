@@ -40,17 +40,18 @@
 
         <h2>VTCleaner for Mac</h2>
         <h3>What it reads</h3>
-        <p>VTCleaner for Mac runs in Apple's App Sandbox and can only see the folders you add with the Open panel. In those folders
-          it reads the names, sizes and dates of files, and the contents of files of the same size to compare them. This information
-          is only used on your Mac to show duplicates and to move the copies you choose to the Trash.</p>
+        <p>VTCleaner for Mac runs in Apple's App Sandbox. It asks you once to allow access to your home folder in the Open panel.
+          It then reads the names, sizes and dates of files in its own list of places, such as your Library caches and logs,
+          Xcode and package-manager folders, and Downloads, and the contents of files of the same size when you look for
+          duplicates. This information is only used on your Mac to show results and to clean what you choose.</p>
         <h3>What it stores on your Mac</h3>
         <table>
           <tr><th>Item</th><th>Purpose</th><th>How long</th></tr>
-          <tr><td>Folder list</td><td>The folders you added, so the app can open them again next time (macOS security bookmarks).</td><td>Until you remove a folder with × or delete the app</td></tr>
-          <tr><td>Settings</td><td>Minimum file size and which copy to keep.</td><td>Until you delete the app</td></tr>
+          <tr><td>Quarantine</td><td>Cleaned files, so you can restore them.</td><td>7 days by default (you choose); empty it any time</td></tr>
+          <tr><td>Audit log</td><td>A list of what was cleaned: file paths, sizes, dates and results.</td><td>30 days by default (you choose); clear it any time in Settings</td></tr>
+          <tr><td>Settings and home-folder permission</td><td>Your preferences and the macOS bookmark that remembers the access you allowed.</td><td>Until you delete the app</td></tr>
         </table>
-        <p>This is kept in the app's own container on your Mac and is never uploaded. Files you remove go to the Trash, where Finder
-          can put them back until you empty it.</p>
+        <p>All of this is kept in the app's own container on your Mac and is never uploaded.</p>
 
         <h2>VTCleaner for iPhone and iPad</h2>
         <h3>Photo library</h3>
