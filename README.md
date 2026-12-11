@@ -1,0 +1,31 @@
+# TCleaner website
+
+Static site (HTML + CSS, no JavaScript, no trackers, no external fonts) for Mac TCleaner and iOS TCleaner, published with GitHub Pages.
+
+## URLs for App Store Connect
+
+| App Store Connect field | URL / value |
+|---|---|
+| Marketing URL | https://vt921102.github.io/tcleaner-site/ |
+| Support URL | https://vt921102.github.io/tcleaner-site/support.html |
+| Privacy Policy URL | https://vt921102.github.io/tcleaner-site/privacy.html |
+| Copyright | © 2026 Toan Le |
+| Terms / copyright page | https://vt921102.github.io/tcleaner-site/copyright.html |
+
+App Privacy ("nutrition label"): **Data Not Collected**. The apps make no network connections and use no third-party SDKs.
+
+## Pages
+
+- `index.html`: marketing page for both apps
+- `support.html`: contact and FAQ
+- `privacy.html`: privacy policy
+- `copyright.html`: copyright, trademarks, terms of use
+- `404.html`: not-found page
+
+## Preview locally
+
+```bash
+python3 -m http.server 8000   # then open http://localhost:8000
+```
+
+© 2026 Toan Le. All rights reserved.
