@@ -1,6 +1,6 @@
-# TCleaner website
+# VTCleaner website
 
-Static site (HTML + CSS, no JavaScript, no trackers, no external fonts) for Mac TCleaner and iOS TCleaner, published with GitHub Pages.
+Static site (HTML + CSS, no JavaScript, no trackers, no external fonts) for VTCleaner for Mac and VTCleaner for iPhone and iPad, published with GitHub Pages.
 
 ## URLs for App Store Connect
 
