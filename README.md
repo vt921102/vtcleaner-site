@@ -6,11 +6,11 @@ Static site (HTML + CSS, no JavaScript, no trackers, no external fonts) for VTCl
 
 | App Store Connect field | URL / value |
 |---|---|
-| Marketing URL | https://vt921102.github.io/tcleaner-site/ |
-| Support URL | https://vt921102.github.io/tcleaner-site/support.html |
-| Privacy Policy URL | https://vt921102.github.io/tcleaner-site/privacy.html |
+| Marketing URL | https://vt921102.github.io/vtcleaner-site/ |
+| Support URL | https://vt921102.github.io/vtcleaner-site/support.html |
+| Privacy Policy URL | https://vt921102.github.io/vtcleaner-site/privacy.html |
 | Copyright | © 2026 Toan Le |
-| Terms / copyright page | https://vt921102.github.io/tcleaner-site/copyright.html |
+| Terms / copyright page | https://vt921102.github.io/vtcleaner-site/copyright.html |
 
 App Privacy ("nutrition label"): **Data Not Collected**. The apps make no network connections and use no third-party SDKs.
 
